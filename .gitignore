@@ -1,0 +1,53 @@
+# =========================
+# Node Modules (all levels)
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Environment Files
+# =========================
+# Ignore all .env files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# But if you want to keep example env files
+!*.env.example
+
+# Specifically ensure backend .env is ignored
+backend/.env
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Build / Output
+# =========================
+dist/
+build/
+.out/
+.next/
+coverage/
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Misc
+# =========================
+*.local
+.cache/
